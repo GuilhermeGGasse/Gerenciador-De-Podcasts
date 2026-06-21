@@ -1,0 +1,20 @@
+[
+    {
+        "podcastTitle": "GuiCast",
+        "name": "Guilherme",
+        "videoId": "VsnHQ30",
+        "categories": [
+            "health, fitness"
+        ],
+        "link": "https://www.youtube.com/watch?=example1"
+    },
+    {
+        "podcastTitle": "FLOW",
+        "name": "Monark",
+        "videoId": "GtrYU55",
+        "categories": [
+            "Social, sports"
+        ],
+        "link": "https://www.youtube.com/watch?=example2"
+    }
+]
